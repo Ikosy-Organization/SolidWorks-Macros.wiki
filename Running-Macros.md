@@ -6,3 +6,5 @@ To run a macro for the first time, go to "Tools->Macros->Run...".
 <img src="https://github.com/Ikosy-Organization/SolidWorks-Macros/blob/master/Documentation/Running%20First%20Time%20-%20Menu%20Bar.png" width="650" alt="Menu bar access to macros.">
 </p>
 
+https://github.com/Ikosy-Organization/SolidWorks-Macros/blob/  /Documentation/Running%20First%20Time%20-%20Menu%20Bar.png
+
