@@ -1,4 +1,4 @@
-# SetAllConfigurationsToDisplayConfigurationName
+# About
 Sets all the configurations in an assembly to display the configuration name in the bill of materials and in the list of configurations.
 
 For use with:
