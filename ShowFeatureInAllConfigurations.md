@@ -5,5 +5,5 @@ For use with:
 * Parts
 
 <p align="center">
-<img src="https://github.com/Ikosy-Organization/SolidWorks-Macros/blob/main/Documentation/ShowFeatureInAllConfigurations.png" width="350" alt="">
+<img src="https://github.com/Ikosy-Organization/SolidWorks-Macros/blob/main/Documentation/ShowFeatureInAllConfigurations.png" width="350" alt="The show button can be found by right clicking on a feature.">
 </p>
