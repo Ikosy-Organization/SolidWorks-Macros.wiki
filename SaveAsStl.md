@@ -6,8 +6,8 @@ For use with:
 
 ## Limitations
 * Configurations must not start or end in a space.
-* The suffix switch <span style="color:red">**S**</span> must come before the configuration switches (A or C).
-* The A and C switches are mutually exclusive.
+* The suffix switch <span style="color:red">**S**</span> must come before the configuration switches (**A** or **C**).
+* The **A** and **C** switches are mutually exclusive.
 
 
 
