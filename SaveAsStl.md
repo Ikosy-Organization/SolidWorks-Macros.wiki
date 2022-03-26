@@ -29,3 +29,30 @@ The behavior for each option is explained below.  For the example outputs, assum
 Solidworks file name: _file_name.sldprt_
 
 Configuration names: _configuration_a, configuration_b_
+
+#### No Coordinate System
+The STL is output using the default coordinate system
+
+Output:
+
+_file_name.stl_
+
+#### 3D Printing
+The STL is output using this coordinate system.
+
+Output:
+
+_file_name.stl_
+
+#### 3D Printing | S | system_a |
+#### 3D Printing | S | system_b |
+The STL is output using each coordinate system with the suffixes appended to the part name.  The use of multiple coordinate system allows, for example, creating mirrored output without having to create another part or configuration.
+
+Output:
+
+_file_name - system_a.stl_
+
+_file_name - system_b.stl_
+
+
+
