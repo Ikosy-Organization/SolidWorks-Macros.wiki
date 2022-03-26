@@ -4,21 +4,22 @@ This macro is used for exporting geometry to STLs.  It automates several manual 
 For use with:
 * Parts
 
+## Use
+The macro can be used on any part file.  However, advanced features can be utilized by providing coordinate system(s) that start with the prefix **_3D Printing_**.
+
+
+
+## Syntax
+The general syntax is:
+
+**3D Printing | S | X | A/C | Y |**
+
+- **S** : Optional when one **_3D Printing_** coordinate system is provided and required when multiple are used.  It specifies that **X** is an identifier for this particular coordinate system.  **S** and **X** must always be used together.  Also used a suffix in the output file name.
+- **A** : Optional.  A configuration switch that specifies the coordinate system should be applied to all configurations.  **Y** is omitted for this option.
+- **C** : Optional. A configuration switch that specifies the coordinate system applies to a specific configuration, **Y**.  **C** and **Y** must always be used together.
+
 ## Limitations
 * Configurations must not start or end in a space.
 * The suffix switch <span style="color:red">**S**</span> must come before the configuration switches (**A** or **C**).
 * The **A** and **C** switches are mutually exclusive.
 
-<style>
-s { text-decoration:none; } //strike-through
-s { color: green }
-</style>
-
-$\color{color-code}{your-text-here}$
-
-~~Ssssss~~
-<span style="color:red">~~Ssssss~~</span>
-
-<font color='red'>ssss</font>
-
-How it behaves depends on if there are coordinate system(s) that start with the prefix _3D Printing_.
