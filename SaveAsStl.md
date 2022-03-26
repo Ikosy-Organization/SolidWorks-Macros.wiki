@@ -20,6 +20,12 @@ The general syntax is:
 
 ## Limitations
 * Configurations must not start or end in a space.
-* The suffix switch <span style="color:red">**S**</span> must come before the configuration switches (**A** or **C**).
+* The suffix switch **S** must always precede the configuration switches (**A** or **C**).
 * The **A** and **C** switches are mutually exclusive.
 
+## Behavioral Examples
+The behavior for each option is explained below.  For the example outputs, assume the following information.
+
+Solidworks file name: _file_name.sldprt_
+
+Configuration names: _configuration_a, configuration_b_
