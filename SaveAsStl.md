@@ -10,6 +10,6 @@ For use with:
 * The **A** and **C** switches are mutually exclusive.
 
 
-
+<span style="color:red">**S**</span>
 
 How it behaves depends on if there are coordinate system(s) that start with the prefix _3D Printing_.
