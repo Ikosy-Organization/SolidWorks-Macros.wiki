@@ -14,4 +14,6 @@ s { color: green }
 ~~Ssssss~~
 <span style="color:red">~~Ssssss~~</span>
 
+<font color='red'>ssss</font>
+
 How it behaves depends on if there are coordinate system(s) that start with the prefix _3D Printing_.
