@@ -14,6 +14,8 @@ s { text-decoration:none; } //strike-through
 s { color: green }
 </style>
 
+$\color{color-code}{your-text-here}$
+
 ~~Ssssss~~
 <span style="color:red">~~Ssssss~~</span>
 
