@@ -11,6 +11,7 @@ For use with:
 
 s { text-decoration:none; } //strike-through
 s { color: green }
-<span style="color:red">~~S~~</span>
+~~Ssssss~~
+<span style="color:red">~~Ssssss~~</span>
 
 How it behaves depends on if there are coordinate system(s) that start with the prefix _3D Printing_.
