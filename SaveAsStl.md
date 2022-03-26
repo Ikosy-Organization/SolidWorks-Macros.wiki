@@ -9,8 +9,11 @@ For use with:
 * The suffix switch <span style="color:red">**S**</span> must come before the configuration switches (**A** or **C**).
 * The **A** and **C** switches are mutually exclusive.
 
+<style>
 s { text-decoration:none; } //strike-through
 s { color: green }
+</style>
+
 ~~Ssssss~~
 <span style="color:red">~~Ssssss~~</span>
 
