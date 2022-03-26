@@ -9,7 +9,8 @@ For use with:
 * The suffix switch <span style="color:red">**S**</span> must come before the configuration switches (**A** or **C**).
 * The **A** and **C** switches are mutually exclusive.
 
-
-<span style="color:red">**S**</span>
+s { text-decoration:none; } //strike-through
+s { color: green }
+<span style="color:red">~~S~~</span>
 
 How it behaves depends on if there are coordinate system(s) that start with the prefix _3D Printing_.
