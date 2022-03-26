@@ -54,5 +54,42 @@ _file_name - system_a.stl_
 
 _file_name - system_b.stl_
 
+#### 3D Printing | A |
+The coordinate system is applied to every configuration.
+
+Output:
+
+_file_name - configuration_a.stl_
+
+_file_name - configuration_b.stl_
+
+#### 3D Printing | C | configuration_a |
+The coordinate system is applied to the specified configuration.
+
+Output:
+
+_file_name - configuration_a.stl_
+
+#### 3D Printing | S | system_a | A |
+#### 3D Printing | S | system_b | A |
+The STL is output using each coordinate system with the suffix appended to the part name.  The coordinate system is applied to every configuration.
+
+Output:
+
+_file_name - system_a - configuration_a.stl_
+
+_file_name - system_a - configuration_b.stl_
+
+_file_name - system_b - configuration_a.stl_
+
+_file_name - system_b - configuration_b.stl_
+
+#### 3D Printing | S | system_a | C | configuration_a |
+The STL is output using the coordinate system and applied to the specified configuration.  The suffix is appended to the part name.
+
+Output:
+
+_file_name - system_a - configuration_a.stl_
+
 
 
