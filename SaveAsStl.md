@@ -12,16 +12,17 @@ The macro can be used on any part file.  However, advanced features can be utili
 ## Syntax
 The general syntax is:
 
-**3D Printing | S | X | A/C | Y |**
+**3D Printing | A/C | Y | S | X |**
 
-- **S** : Optional when one **_3D Printing_** coordinate system is provided and required when multiple are used.  It specifies that **X** is an identifier for this particular coordinate system.  **S** and **X** must always be used together.  Also used a suffix in the output file name.
 - **A** : Optional.  A configuration switch that specifies the coordinate system should be applied to all configurations.  **Y** is omitted for this option.
 - **C** : Optional. A configuration switch that specifies the coordinate system applies to a specific configuration, **Y**.  **C** and **Y** must always be used together.
+- **S** : Optional when one **_3D Printing_** coordinate system is provided and required when multiple are used.  It specifies that **X** is an identifier for this particular coordinate system.  **S** and **X** must always be used together.  Also used a suffix in the output file name.
+- **X** : Required if **S** is used.  The suffix to use for the coordinate system.
 
 ## Limitations
-* Configurations must not start or end in a space.
-* The suffix switch **S** must always precede the configuration switches (**A** or **C**).
+* Configuration names must not start or end in a space.
 * The **A** and **C** switches are mutually exclusive.
+* The suffix switch **S** must always follow the configuration switches (**A** or **C**).
 
 ## Behavioral Examples
 The behavior for each option is explained below.  For the example outputs, assume the following information.
@@ -70,26 +71,26 @@ Output:
 
 _file_name - configuration_a.stl_
 
-#### 3D Printing | S | system_a | A |
-#### 3D Printing | S | system_b | A |
+#### 3D Printing | A | S | system_a |
+#### 3D Printing | A | S | system_b |
 The STL is output using each coordinate system with the suffix appended to the part name.  The coordinate system is applied to every configuration.
 
 Output:
 
-_file_name - system_a - configuration_a.stl_
+_file_name - configuration_a - system_a.stl_
 
-_file_name - system_a - configuration_b.stl_
+_file_name - configuration_b - system_a.stl_
 
-_file_name - system_b - configuration_a.stl_
+_file_name - configuration_a - system_b.stl_
 
-_file_name - system_b - configuration_b.stl_
+_file_name - configuration_b - system_b.stl_
 
-#### 3D Printing | S | system_a | C | configuration_a |
+#### 3D Printing | C | configuration_a | S | system_a |
 The STL is output using the coordinate system and applied to the specified configuration.  The suffix is appended to the part name.
 
 Output:
 
-_file_name - system_a - configuration_a.stl_
+_file_name - configuration_a - system_a.stl_
 
 
 
