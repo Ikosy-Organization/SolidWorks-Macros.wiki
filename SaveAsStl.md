@@ -15,9 +15,10 @@ The general syntax is:
 **3D Printing | A/C | Y | S | X |**
 
 - **A** : Optional.  A configuration switch that specifies the coordinate system should be applied to all configurations.  **Y** is omitted for this option.
-- **C** : Optional. A configuration switch that specifies the coordinate system applies to a specific configuration, **Y**.  **C** and **Y** must always be used together.
-- **S** : Optional when one **_3D Printing_** coordinate system is provided and required when multiple are used.  It specifies that **X** is an identifier for this particular coordinate system.  **S** and **X** must always be used together.  Also used a suffix in the output file name.
-- **X** : Required if **S** is used.  The suffix to use for the coordinate system.
+- **C** : Optional. A configuration switch that specifies the coordinate system applies to a specific configuration, **Y**.
+- **Y** : Required if **C** is used.  It is the configuration name to apply the coordinate system to.
+- **S** : Optional when one **_3D Printing_** coordinate system is provided and required when multiple are used.  It specifies that the suffix **X** is to be appended to the output file name.  **S** and **X** must always be used together.
+- **X** : Required if **S** is used.  The suffix to use for the coordinate system.  Must be used in conjunction with **S**.
 
 ## Limitations
 * Configuration names must not start or end in a space.
