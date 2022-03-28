@@ -32,7 +32,7 @@ Solidworks file name: _file_name.sldprt_
 Configuration names: _configuration_a, configuration_b_
 
 #### No Coordinate System
-The STL is output using the default coordinate system
+The STL is output using the default coordinate system.
 
 Output:
 
@@ -45,15 +45,15 @@ Output:
 
 _file_name.stl_
 
-#### 3D Printing | S | system_a |
-#### 3D Printing | S | system_b |
+#### 3D Printing | S | suffix_a |
+#### 3D Printing | S | suffix_b |
 The STL is output using each coordinate system with the suffixes appended to the part name.  The use of multiple coordinate system allows, for example, creating mirrored output without having to create another part or configuration.
 
 Output:
 
-_file_name - system_a.stl_
+_file_name - suffix_a.stl_
 
-_file_name - system_b.stl_
+_file_name - suffix_b.stl_
 
 #### 3D Printing | A |
 The coordinate system is applied to every configuration.
@@ -71,26 +71,26 @@ Output:
 
 _file_name - configuration_a.stl_
 
-#### 3D Printing | A | S | system_a |
-#### 3D Printing | A | S | system_b |
+#### 3D Printing | A | S | suffix_a |
+#### 3D Printing | A | S | suffix_b |
 The STL is output using each coordinate system with the suffix appended to the part name.  The coordinate system is applied to every configuration.
 
 Output:
 
-_file_name - configuration_a - system_a.stl_
+_file_name - configuration_a - suffix_a.stl_
 
-_file_name - configuration_b - system_a.stl_
+_file_name - configuration_b - suffix_a.stl_
 
-_file_name - configuration_a - system_b.stl_
+_file_name - configuration_a - suffix_b.stl_
 
-_file_name - configuration_b - system_b.stl_
+_file_name - configuration_b - suffix_b.stl_
 
-#### 3D Printing | C | configuration_a | S | system_a |
+#### 3D Printing | C | configuration_a | S | suffix_a |
 The STL is output using the coordinate system and applied to the specified configuration.  The suffix is appended to the part name.
 
 Output:
 
-_file_name - configuration_a - system_a.stl_
+_file_name - configuration_a - suffix_a.stl_
 
 
 
