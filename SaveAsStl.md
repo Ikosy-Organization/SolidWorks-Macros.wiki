@@ -4,12 +4,12 @@ This macro is used for exporting geometry to STLs.  It automates several manual 
 For use with:
 * Parts
 
-## Use
+# Use
 The macro can be used on any part file.  However, advanced features can be utilized by providing coordinate system(s) that start with the prefix **_3D Printing_**.
 
 
 
-## Syntax
+# Syntax
 The general syntax is:
 
 **3D Printing | A/C | Y | S | X |**
@@ -25,7 +25,7 @@ The general syntax is:
 * The **A** and **C** switches are mutually exclusive.
 * The suffix switch **S** must always follow the configuration switches (**A** or **C**).
 
-## Behavioral Examples
+## Examples
 The behavior for each option is explained below.  For the example outputs, assume the following information.
 
 Solidworks file name: _file_name.sldprt_
@@ -93,5 +93,16 @@ Output:
 
 _file_name - configuration_a - suffix_a.stl_
 
+# Defining Coordinate Systems
 
+The process of defining a coordinate system to use for 3D printing is mostly straight forward, but there is one odd behavioral issue.  After adding a coordinate system (from _Reference Geometry_), the following options are presented.
 
+<p align="center">
+<img src="https://github.com/Ikosy-Organization/SolidWorks-Macros/blob/main/Documentation/Creating Coordinate System.png" width="350" alt="">
+</p>
+
+## Rotation
+The green section is for the coordinate system orientation.  Typically, all that is required for 3D printing output is to rotate the output.  In such cases, this section is all you need.  For each axis (direction), specify a plane orthogonal to the axis.
+
+## Translation
+Occassionally, translating the output is required.  Usually this is when two parts must be mated in the slicer.  Use the yellow highlighted section to specify a point to use as the output origin.
