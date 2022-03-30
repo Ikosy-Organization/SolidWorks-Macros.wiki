@@ -105,4 +105,8 @@ The process of defining a coordinate system to use for 3D printing is mostly str
 The green section is for the coordinate system orientation.  Typically, all that is required for 3D printing output is to rotate the output.  In such cases, this section is all you need.  For each axis (direction), specify a plane orthogonal to the axis.
 
 ## Translation
-Occassionally, translating the output is required.  Usually this is when two parts must be mated in the slicer.  Use the yellow highlighted section to specify a point to use as the output origin.
+Occasionally, translating the output is required.  Usually, this is when two parts must be mated in the slicer.  Use the yellow highlighted section to specify a point to use as the output origin.  However, the part must reside entirely in the positive side of the coordinate system (X+, Y+, Z+).  If the part is in the negative side of any of the axis, the offset will be ignored.
+
+<p align="center">
+<img src="https://github.com/Ikosy-Organization/SolidWorks-Macros/blob/main/Documentation/Coordinate System Translation.png" width="350" alt="">
+</p>
