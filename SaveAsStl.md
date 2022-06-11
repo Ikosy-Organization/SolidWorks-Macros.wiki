@@ -6,7 +6,13 @@ For use with:
 * Assemblies
 
 # Use
-The macro can be used on any part file.  However, advanced features can be utilized by providing coordinate system(s) that start with the prefix **_3D Printing_**.
+* The macro can be used on any part or assembly file.  The behavior will automatically adapt to if it is called on a part or assembly.
+* The behavior can further be controlled by providing coordinate system(s) that start with the prefix **_3D Printing_**.
+
+## Part
+
+
+## Assembly
 
 
 
