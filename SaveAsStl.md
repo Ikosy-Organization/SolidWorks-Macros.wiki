@@ -16,7 +16,13 @@ For use with:
     * The part is processed according to the switches provided.
 
 ## Assembly
-Assembly processing is more complex.
+When called on an assembly, the following dialog will appear:
+<p align="center">
+<img src="https://github.com/Ikosy-Organization/SolidWorks-Macros/blob/main/Documentation/Assembly%20Processing%20Options.png" width="500" alt="Menu bar access to macros.">
+</p>
+
+
+
 * If no **_3D Printing_** coordinate system is provided.
 * If one or more **_3D Printing_** coordinate system is provided.
 
