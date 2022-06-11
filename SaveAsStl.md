@@ -3,6 +3,7 @@ This macro is used for exporting geometry to STLs.  It automates several manual 
 
 For use with:
 * Parts
+* Assemblies
 
 # Use
 The macro can be used on any part file.  However, advanced features can be utilized by providing coordinate system(s) that start with the prefix **_3D Printing_**.
