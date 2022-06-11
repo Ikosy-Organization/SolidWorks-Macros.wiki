@@ -16,7 +16,7 @@ For use with:
     * The part is processed according to the switches provided.
 
 ## Assembly
-Assemblies can be processed so that the assembly, subassemblies, and parts that are in use are exported.  The processing only includes active configurations.  This allows all STLs for a given configuration to be exported in one step.
+Assemblies can be processed so that the assembly, subassemblies, and parts are exported.  The processing only includes active configurations.  This allows all STLs for a given configuration to be exported in one step.
 
 When called on an assembly, the dialog box below will appear.  This allows you to select which components are processed.
 <p align="center">
