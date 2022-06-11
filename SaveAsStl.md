@@ -10,13 +10,15 @@ For use with:
 * The behavior can further be controlled by providing coordinate system(s) that start with the prefix **_3D Printing_**.
 
 ## Part
-* No coordinate system is provided.
+* If no **_3D Printing_** coordinate system is provided.
     * The part is processed the same as if exported as an STL by using _File->Save As_.
-* If a coordinate system is provided, the part is processed according to the switches provided.
+* If one or more **_3D Printing_** coordinate system is provided.
+    * The part is processed according to the switches provided.
 
 ## Assembly
-* 
-The assembly is skipped and the components are
+Assembly processing is more complex.
+* If no **_3D Printing_** coordinate system is provided.
+* If one or more **_3D Printing_** coordinate system is provided.
 
 
 # Syntax
