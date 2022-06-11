@@ -16,16 +16,14 @@ For use with:
     * The part is processed according to the switches provided.
 
 ## Assembly
-When called on an assembly, the following dialog will appear:
+Assemblies can be processed so that the assembly, subassemblies, and parts that are in use are exported.  The processing only includes active configurations.  This allows all STLs for a given configuration to be exported in one step.
+
+When called on an assembly, the dialog box below will appear.  This allows you to select which components are processed.
 <p align="center">
-<img src="https://github.com/Ikosy-Organization/SolidWorks-Macros/blob/main/Documentation/Assembly%20Processing%20Options.png" width="500" alt="Menu bar access to macros.">
+<img src="https://github.com/Ikosy-Organization/SolidWorks-Macros/blob/main/Documentation/Assembly%20Processing%20Options.png" width="475" alt="Menu bar access to macros.">
 </p>
 
-
-
-* If no **_3D Printing_** coordinate system is provided.
-* If one or more **_3D Printing_** coordinate system is provided.
-
+Starting with the top most assembly, each assembly and part is checked to see if they meet the criteria selected from the dialog box and, if so, processed.
 
 # Syntax
 The general syntax is:
