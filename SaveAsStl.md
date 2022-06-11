@@ -10,10 +10,13 @@ For use with:
 * The behavior can further be controlled by providing coordinate system(s) that start with the prefix **_3D Printing_**.
 
 ## Part
-
+* No coordinate system is provided.
+    * The part is processed the same as if exported as an STL by using _File->Save As_.
+* If a coordinate system is provided, the part is processed according to the switches provided.
 
 ## Assembly
-
+* 
+The assembly is skipped and the components are
 
 
 # Syntax
@@ -55,7 +58,7 @@ _file_name.stl_
 
 #### 3D Printing | S | suffix_a |
 #### 3D Printing | S | suffix_b |
-The STL is output using each coordinate system with the suffixes appended to the part name.  The use of multiple coordinate system allows, for example, creating mirrored output without having to create another part or configuration.
+The STL is output using each coordinate system with the suffixes appended to the part name.  The use of multiple coordinate systems allows, for example, creating mirrored output without having to create another part or configuration.
 
 Output:
 
